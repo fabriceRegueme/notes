@@ -53,6 +53,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Nunito","Sego
 .spread.gone{display:none}
 .bar[hidden]{display:none}
 .spread.collapsed .tab::after{content:"Afficher";float:right;font-weight:400;color:var(--muted)}
+.page + .page{text-transform:uppercase}
 .tab{display:none}
 .spread.collapsed{grid-template-columns:1fr;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.18),0 5px 0 -2px var(--paper),0 6px 4px -2px rgba(0,0,0,.22)}
 .spread.collapsed::after{display:none}
@@ -71,7 +72,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Nunito","Sego
  <button id="add">Ajouter une fiche</button>
  <button id="print">Imprimer</button>
  <button id="theme">Clair / sombre</button>
- <span>Clique sur un champ pour écrire.</span>
 </div>
 <div class="bar" id="gonebar" hidden></div>
 <p id="empty" class="empty" hidden>Les jours de cette semaine sont passés. Choisis une autre semaine.</p>
