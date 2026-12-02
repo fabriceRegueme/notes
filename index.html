@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Nunito","Sego
 .bar button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 .bar input[type=date]{font:inherit;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;color-scheme:light dark}
 .bar input[type=date]:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
-.bar .wk{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bar .wk{display:flex;flex:1;gap:6px;align-items:center;flex-wrap:wrap}
 .bar #range{font-weight:700;color:var(--navy)}
 .bar #wknum{font-weight:700;color:var(--navy)}
 .bar span{color:var(--muted);margin-left:auto;font-size:14px}
@@ -128,7 +128,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 </head>
 <body>
 <div class="bar">
- <div class="wk"><button id="prev" aria-label="Semaine précédente">‹</button><input type="date" id="pick" aria-label="Choisir un jour de la semaine"><button id="next" aria-label="Semaine suivante">›</button><span id="range" style="margin-left:4px;font-size:16px"></span><span id="wknum" style="margin-left:8px;font-size:16px"></span></div>
+ <div class="wk"><button id="prev" aria-label="Semaine précédente">‹</button><input type="date" id="pick" aria-label="Choisir un jour de la semaine"><button id="next" aria-label="Semaine suivante">›</button><span id="range" style="margin-left:4px;font-size:16px"></span><span id="wknum" style="margin-left:auto;padding-right:8px;font-size:16px"></span></div>
  <details class="menu" id="menu"><summary>Menu</summary><div class="menulist">
   <button id="add">Ajouter une fiche</button>
   <button id="recbtn" type="button">Tâches récurrentes</button>
